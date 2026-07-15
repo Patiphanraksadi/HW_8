@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | ปฏิภาณ รักษาดี</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <div class="nav-wrap">
+    <a class="brand" href="index.html"><span class="dot"></span>knight.dev</a>
+    <nav class="menu" aria-label="เมนูหลัก">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section>
+    <p class="eyebrow">// portfolio</p>
+    <h1>ผลงานการบ้าน</h1>
+    <p class="muted">เลือกดูผลงานได้จากช่อง (slot) ด้านล่าง — ออกแบบให้เพิ่มการบ้านชิ้นใหม่ได้ง่าย
+      โดยเพียงเพิ่ม slot ใหม่ในรายการ</p>
+  </section>
+
+  <section class="vending">
+    <h2>🛒 Vending Machine — เลือกผลงาน</h2>
+    <div class="slot-grid">
+
+      <div class="slot">
+        <span class="slot-code mono">A1</span>
+        <h3>Vending Machine Simulator</h3>
+        <p class="muted">โปรแกรมจำลองการทำงานของเครื่องจำหน่ายสินค้าอัตโนมัติ
+          เขียนด้วย Python จำลองการหยอดเหรียญ เลือกสินค้า และทอนเงิน</p>
+        <div class="slot-actions">
+          <a class="btn primary" data-view href="#">View</a>
+          <a class="btn" href="#" download>Download</a>
+        </div>
+      </div>
+
+      <div class="slot">
+        <span class="slot-code mono">A2</span>
+        <h3>HW8 — Personal Homepage</h3>
+        <p class="muted">เว็บไซต์ส่วนตัวหน้านี้เอง พัฒนาด้วย HTML5 + CSS
+          (Flexbox + Grid) พร้อม deploy บน IIS และ Cloud</p>
+        <div class="slot-actions">
+          <a class="btn primary" data-view href="index.html">View</a>
+          <a class="btn" href="#" download>Download</a>
+        </div>
+      </div>
+
+      <div class="slot">
+        <span class="slot-code mono">B1</span>
+        <h3>การบ้านชิ้นถัดไป</h3>
+        <p class="muted">พื้นที่ว่างสำหรับเพิ่มผลงานการบ้านในอนาคต —
+          เพียง copy โครงสร้าง .slot นี้แล้วใส่ข้อมูลใหม่</p>
+        <div class="slot-actions">
+          <a class="btn" href="#">View</a>
+          <a class="btn" href="#" download>Download</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
